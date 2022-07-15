@@ -1,6 +1,6 @@
-# Variable Consistency
+## Variable Consistency
   All timers and timer calculations should round down via `floor()`.
-# Functions
+## Functions
   `draw_set_alpha()` must be set before a draw event due to a helper function for timer flashing.
-# Globals
+## Globals
   todo
